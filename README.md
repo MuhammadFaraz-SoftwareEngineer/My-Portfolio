@@ -66,8 +66,7 @@ MY_PORTFOLIO/
 │   │   └── app.js
 │   ├── server.js
 │   └── package.json
-│
-├── demo_video
+|
 ├── .gitignore
 └── README.md
 ```
