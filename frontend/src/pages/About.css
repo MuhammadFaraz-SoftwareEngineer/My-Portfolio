@@ -1,0 +1,72 @@
+.about-section {
+  padding: var(--section-pad);
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 64px;
+  align-items: start;
+}
+
+.about-text p {
+  color: var(--text-secondary); 
+  font-size: 0.97rem;
+  margin-bottom: 18px;
+  line-height: 1.8;
+}
+
+.about-text p strong {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.about-facts {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.about-fact {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 16px 18px;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.about-fact:hover {
+  border-color: var(--border-hover);
+  background: var(--bg-card-hover);
+}
+
+.about-fact-icon {
+  font-size: 1.2rem;
+  min-width: 24px;
+  text-align: center;
+  margin-top: 2px;
+}
+
+.about-fact-content h4 {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--accent-blue);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-bottom: 3px;
+}
+
+.about-fact-content p {
+  font-size: 0.93rem;
+  color: var(--text-primary);
+}
+
+@media (max-width: 900px) {
+  .about-grid { 
+    grid-template-columns: 1fr; 
+    gap: 40px; 
+  }
+}

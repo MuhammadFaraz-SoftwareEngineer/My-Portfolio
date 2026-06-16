@@ -1,0 +1,13 @@
+.footer {
+  padding: 30px 0;
+  border-top: 1px solid var(--border);
+  text-align: center;
+}
+
+.footer p {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  font-family: var(--font-display);
+}
+
+.footer span { color: var(--accent-blue); }
