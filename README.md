@@ -6,7 +6,8 @@ A full stack personal portfolio website built with the MERN Stack. Visitors can 
 
 ## Live Preview
 
-> Coming soon after deployment
+**Portfolio:** [my-portfolio-two-beige-17.vercel.app](https://my-portfolio-two-beige-17.vercel.app)
+**Backend API:** [my-portfolio-ahsv.vercel.app](https://my-portfolio-ahsv.vercel.app)
 
 ---
 
